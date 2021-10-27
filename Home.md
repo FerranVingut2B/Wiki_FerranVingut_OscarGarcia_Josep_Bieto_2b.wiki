@@ -3,7 +3,9 @@ Esperemos que les sirva de utilidad y dejen sus likes jasjajasjasjs
 
 [![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/DragonFallDef.png?raw=true)](http://www.google.es)
 
+Kid Boo
 [![t](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/kidboo.jpg?raw=true)](Ben%2010)
+Click para mas informacion
 
 
 Pd: Macarrones con tomatiko.
