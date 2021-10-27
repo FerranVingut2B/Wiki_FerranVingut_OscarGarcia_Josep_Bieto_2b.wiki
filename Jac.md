@@ -1,1 +1,0 @@
-[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Jack_(Artwork_IE_T3).png)](Jac)
