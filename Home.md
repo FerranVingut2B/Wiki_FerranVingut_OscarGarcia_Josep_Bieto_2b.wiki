@@ -1,13 +1,23 @@
-### Bienvenidos a la wikipedia oficial de Dragon Ball!
+#  Bienvenidos a la wikipedia oficial de Dragon Ball!
 Esperemos que les sirva de utilidad y dejen sus likes jasjajasjasjs
 
 [![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/DragonFallDef.png?raw=true)](http://www.google.es)
 
-### Kid Boo
+#  Kid Boo
 
 [![t](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/kidboo.jpg?raw=true)](Ben%2010)
 
-# Click para mas informacion
+###  Click en la foto para mas informacion
+
+# Gokú
+
 [![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](http://www.google.es)
+
+###  Click en la foto para mas informacion
+
+# Vegeta
+
+
+###  Click en la foto para mas informacion
 
 Pd: Macarrones con tomatiko.
