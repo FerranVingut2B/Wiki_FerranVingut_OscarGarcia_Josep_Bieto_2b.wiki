@@ -11,7 +11,7 @@ Esperemos que les sirva de utilidad y dejen sus likes jasjajasjasjs
 
 # Gokú
 
-[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](http://www.google.es)
+[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](Jac)
 
 ###  Click en la foto para mas informacion
 
