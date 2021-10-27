@@ -39,7 +39,6 @@ Tiene el cabello castaño y corto, un cuerpo ejercitado, suele llevar barba cort
 
 ## **Info**
 ![Texto](https://static.wikia.nocookie.net/youtubepedia/images/0/00/Vejetasietesietesiete.jpg/revision/latest/scale-to-width-down/343?cb=20200509232029&path-prefix=es)
------- | ------
 Nombre Real | Samuel de Luque Batuecas
 ------ | ------
 Canal | [Vegetta777](https://youtube.com/Vegetta777)
