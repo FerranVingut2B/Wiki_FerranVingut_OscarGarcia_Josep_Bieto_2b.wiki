@@ -17,6 +17,7 @@ Esperemos que les sirva de utilidad y dejen sus likes jasjajasjasjs
 
 # Vegeta
 
+[![Texto](https://pbs.twimg.com/profile_images/1208886231473328128/jvtvdEbM_400x400.jpg)](Vegetta777)
 
 ###  Click en la foto para mas informacion
 
