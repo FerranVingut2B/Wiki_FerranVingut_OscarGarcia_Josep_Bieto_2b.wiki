@@ -83,8 +83,8 @@ La verdad que conocerte no entraba en mis plane', ah, ah
 
 ## **Info**
 ![Texto](https://static.wikia.nocookie.net/youtubepedia/images/0/00/Vejetasietesietesiete.jpg/revision/latest/scale-to-width-down/343?cb=20200509232029&path-prefix=es)
-Nombre Real | Samuel de Luque Batuecas
+Nombre Real | Jesús Gil
 ------ | ------
-Canal | [Vegetta777](https://youtube.com/Vegetta777)
-Nacimiento | Española
-Nacionalidad | Andorra
+Información relevante | [Click here](https://www.youtube.com/watch?v=W4DnTnJpbQE&ab_channel=Denis)
+Nacimiento | São Paulo, Brasil
+Nacionalidad | Euskadi
