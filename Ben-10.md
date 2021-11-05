@@ -80,6 +80,10 @@ Esa mami me tiene loco
 Ya casi no cojo playa, contando lunares
 Ahora vente donde tú ya sabe'
 La verdad que conocerte no entraba en mis plane', ah, ah
+
+## **Info**
+![Texto](https://static.wikia.nocookie.net/youtubepedia/images/0/00/Vejetasietesietesiete.jpg/revision/latest/scale-to-width-down/343?cb=20200509232029&path-prefix=es)
+Nombre Real | Samuel de Luque Batuecas
 ------ | ------
 Canal | [Vegetta777](https://youtube.com/Vegetta777)
 Nacimiento | Española
