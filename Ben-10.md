@@ -81,6 +81,8 @@ Ya casi no cojo playa, contando lunares
 Ahora vente donde tú ya sabe'
 La verdad que conocerte no entraba en mis plane', ah, ah
 
+
+------|------
 Información Revevante | [Click here](https://www.youtube.com/watch?v=W4DnTnJpbQE&ab_channel=Denis)
 Nacimiento | São Paulo, Brasil
 Nacionalidad | Euskadi
