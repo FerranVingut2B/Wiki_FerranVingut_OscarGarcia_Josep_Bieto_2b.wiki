@@ -82,7 +82,7 @@ Ahora vente donde tú ya sabe'
 La verdad que conocerte no entraba en mis plane', ah, ah
 
 ## **Info**
-![Texto](https://static.wikia.nocookie.net/youtubepedia/images/0/00/Vejetasietesietesiete.jpg/revision/latest/scale-to-width-down/343?cb=20200509232029&path-prefix=es)
+![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Jesus%20Gil.jpg?raw=true)
 Nombre Real | Jesús Gil
 ------ | ------
 Información relevante | [Click here](https://www.youtube.com/watch?v=W4DnTnJpbQE&ab_channel=Denis)
