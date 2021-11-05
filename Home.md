@@ -1,7 +1,7 @@
 #  Bienvenidos a la wikipedia oficial de Dragon Ball!
 ### Esperemos que les sirva de utilidad y dejen sus likes jasjajasjasjs
 
-[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/DragonFallDef.png?raw=true)](https://www.minijuegos.com/juego/dragon-ball-fierce-fighting-v21)
+[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/DragonFallDef.png?raw=true)](https://www.txori.com/index.php?static5/dbdevolution)
 
 #  Kid Boo
 
