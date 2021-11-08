@@ -1,6 +1,10 @@
 [![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Jack_(Artwork_IE_T3).png)](Jac)
 
-Dwayne Johnson, o mejor conocido en España como Ron Whisley, es uno de los personajes mas iconicos de la franquicia de Dragon Ball, y a su mismo tiempo, uno de los mas poderosos y temibles de la serie.
+
+
+Dwayne Johnson, o mejor conocido en España como Cemento, es uno de los personajes mas iconicos de la franquicia de Dragon Ball, y a su mismo tiempo, uno de los mas poderosos y temibles de la serie.
+
+## Personalidad
 
 Su perfil psíquico, más que el de un loco, es el de un visionario que, pese a sus alucinaciones, tiene momentos de lucidez mental en los que dice cosas muy sensatas. En el fondo, su relativa locura no es mucho mayor que la del resto de personajes que pasan por personas normales. Además, posee una gran imaginación, con la cual modificará la realidad a su antojo para poder realizar su sueño de ser un gran caballero andante.
 
