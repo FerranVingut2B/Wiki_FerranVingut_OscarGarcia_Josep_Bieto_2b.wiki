@@ -11,7 +11,7 @@
 
 # Gokú
 
-[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](Jac)
+[![Texto](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](Ben Affleck)
 
 ###  Click en la foto para mas informacion
 
