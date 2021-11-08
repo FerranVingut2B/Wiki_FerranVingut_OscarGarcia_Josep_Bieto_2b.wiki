@@ -11,7 +11,7 @@
 
 # Gokú
 
-[![t](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](Dwayne%Johnson)
+[![t](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/blob/main/Goku_DBZ_Base.png?raw=true)](https://github.com/FerranVingut2B/Wiki_FerranVingut_OscarGarcia_Josep_Bieto_2b/wiki/Dwayne-Johnson)
 
 ###  Click en la foto para mas informacion
 
